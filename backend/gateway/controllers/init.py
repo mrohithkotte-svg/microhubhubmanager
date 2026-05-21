@@ -1,0 +1,1 @@
+from .authenticationController import router as AuthenticationRouter #authenticationrouter is a nickname that is used to call from .authenticationController import router
